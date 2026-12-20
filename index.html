@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClickGo - Official Website</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f7ff;
+  color: #101a38;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 7%;
+  background: white;
+  box-shadow: 0 3px 15px #0001;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #0755ed;
+}
+
+.logo img {
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+.hero {
+  background: linear-gradient(135deg,#06134d,#0755ed,#08bde9);
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.hero img {
+  width: 155px;
+  height: 155px;
+  border-radius: 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 35px #0005;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.7;
+  color: #e0edff;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 28px;
+  background: white;
+  color: #0755ed;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 60px 7%;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.title h2 {
+  font-size: 30px;
+  color: #0755ed;
+  margin-bottom: 10px;
+}
+
+.title p {
+  color: #68738c;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 17px;
+  box-shadow: 0 5px 20px #0000000c;
+  border: 1px solid #e6ebf5;
+}
+
+.card .icon {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  margin-bottom: 12px;
+  color: #0755ed;
+}
+
+.card p {
+  color: #68738c;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.download {
+  background: linear-gradient(135deg,#06134d,#0755ed);
+  color: white;
+  text-align: center;
+  border-radius: 22px;
+  padding: 45px 20px;
+}
+
+.download h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.download p {
+  color: #dce8ff;
+  line-height: 1.7;
+}
+
+.apkpure {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 25px auto 10px;
+  background: white;
+  color: #222;
+  padding: 14px;
+  border-radius: 12px;
+  max-width: 280px;
+}
+
+.apkpure img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.apkpure div {
+  text-align: left;
+}
+
+.apkpure small {
+  color: #777;
+}
+
+.download-btn {
+  display: inline-block;
+  background: #13d8ef;
+  color: #06134d;
+  padding: 14px 28px;
+  margin-top: 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #78839b;
+  font-size: 13px;
+}
+
+@media(max-width:700px) {
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  nav {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <img src="clickgo.png" alt="ClickGo Logo">
+    ClickGo
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#fitur">Fitur</a>
+    <a href="#download">Download</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+
+  <img src="clickgo.png" alt="ClickGo">
+
+  <h1>ClickGo</h1>
+
+  <p>
+    Solusi praktis untuk aktivitas klik otomatis.
+    Dengan tampilan sederhana dan fitur yang mudah digunakan,
+    ClickGo membantu membuat aktivitas di layar menjadi lebih efisien.
+  </p>
+
+  <a href="#download" class="btn">Download Aplikasi</a>
+
+</div>
+
+<section id="fitur">
+
+  <div class="title">
+    <h2>Fitur ClickGo</h2>
+    <p>Kenali fitur utama yang tersedia di ClickGo.</p>
+  </div>
+
+  <div class="features">
+
+    <div class="card">
+      <div class="icon">⚡</div>
+      <h3>Aktifkan Aksesibilitas</h3>
+      <p>
+        Aktifkan layanan aksesibilitas Android
+        untuk menggunakan fitur yang memerlukannya.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">👆</div>
+      <h3>Auto Tunggal</h3>
+      <p>
+        Menjalankan klik otomatis menggunakan
+        satu titik klik sesuai pengaturan.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">⚙️</div>
+      <h3>Auto Custom</h3>
+      <p>
+        Sesuaikan pengaturan klik otomatis
+        berdasarkan kebutuhan penggunaan.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<section id="download">
+
+  <div class="download">
+
+    <h2>Download ClickGo</h2>
+
+    <p>
+      Dapatkan aplikasi ClickGo melalui platform
+      distribusi aplikasi APKPure.
+    </p>
+
+    <div class="apkpure">
+      <img
+        src="https://static.apkpures.xyz/www/static/imgs/logo_new@2x.png"
+        alt="APKPure Logo">
+
+      <div>
+        <strong>APKPure</strong><br>
+        <small>Android App Store</small>
+      </div>
+    </div>
+
+    <!-- GANTI LINK INI DENGAN LINK CLICKGO DI APKPURE -->
+    <a
+      href="https://apkpure.com/"
+      class="download-btn"
+      target="_blank"
+      rel="noopener">
+      DOWNLOAD APK ↗
+    </a>
+
+    <p style="font-size:12px;margin-top:15px;">
+      Link halaman ClickGo akan tersedia segera.
+    </p>
+
+  </div>
+
+</section>
+
+<footer>
+  © 2026 ClickGo. All Rights Reserved.
+</footer>
+
+</body>
+</html>
